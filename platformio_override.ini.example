@@ -1,0 +1,11 @@
+[platformio]
+default_envs = esp32dev_adaptive_clock
+
+[env:esp32dev_adaptive_clock]
+extends = env:esp32dev
+lib_deps =
+  ${env:esp32dev.lib_deps}
+  symlink://lib/NeoESP32RmtHI
+custom_usermods =
+  ${env:esp32dev.custom_usermods}
+  wled-adaptive-analog-clock = symlink://..

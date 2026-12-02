@@ -1,0 +1,10 @@
+{
+  "name": "wled-adaptive-analog-clock",
+  "version": "1.0.0",
+  "description": "Adaptive analog clock overlay for WLED rings with 12 or more LEDs",
+  "build": {
+    "libArchive": false,
+    "srcDir": "src"
+  },
+  "dependencies": {}
+}

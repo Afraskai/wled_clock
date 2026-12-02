@@ -1,0 +1,5 @@
+build/
+backups/
+*.bin
+*.elf
+*.uf2
